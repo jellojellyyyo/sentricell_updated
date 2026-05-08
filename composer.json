@@ -1,0 +1,13 @@
+{
+  "name": "sentricell/sentricell-updated",
+  "description": "SentriCell security monitoring dashboard",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "ext-pdo": "*",
+    "ext-curl": "*",
+    "ext-openssl": "*",
+    "ext-json": "*",
+    "ext-mbstring": "*"
+  }
+}
