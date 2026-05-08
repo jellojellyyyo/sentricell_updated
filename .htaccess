@@ -1,0 +1,8 @@
+# Send browsers to HTTPS. Device POST endpoints stay on HTTP until firmware uses HTTPS.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /sentricell/
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{REQUEST_URI} !^/sentricell/(rfid_receive|motion_receive|test_connection)\.php(\?.*)?$ [NC]
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [NE,L,R=301]
+</IfModule>
